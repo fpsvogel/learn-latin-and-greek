@@ -11,7 +11,7 @@ Many of the resources below are free, or free to borrow at Internet Archive. Res
   - [Grammar](#latin-grammar)
   - [Reading](#latin-reading)
   - [Writing](#latin-writing)
-  - [Writing poetry](#latin-writing-poetry)
+  - [Writing poetry](#writing-latin-poetry)
   - [Podcasts and YouTube channels](#latin-podcasts-and-youtube-channels)
   - [Other resource lists](#other-latin-resource-lists)
 - [Ancient Greek](#ancient-greek)
@@ -122,6 +122,9 @@ This is something I'm just starting to explore, but here are good starting point
 - [Do-It-Yourself: How To Write Latin Verse](https://www.suberic.net/~marc/schnur.html) <!-- archive: https://web.archive.org/web/20251130045006/https://suberic.net/~marc/schnur.html -->
 - [Latin elegaic composition](https://lachi-lochu.conlang.org/aoidoi/articles/ktl/LatinElegiacs.pdf) ([related articles](https://lachi-lochu.conlang.org/aoidoi/articles/) at the same domain, including [Greek verse composition](https://lachi-lochu.conlang.org/aoidoi/articles/vc/)!) <!-- archive: https://web.archive.org/web/20260822115957/https://lachi-lochu.conlang.org/aoidoi/articles/ktl/LatinElegiacs.pdf --> <!-- Greek archives: https://web.archive.org/web/20260822121357/https://lachi-lochu.conlang.org/aoidoi/articles/meter/intro.pdf https://web.archive.org/web/20260822121003/https://lachi-lochu.conlang.org/aoidoi/articles/ktl/haiku/ https://web.archive.org/web/20260822120940/https://lachi-lochu.conlang.org/aoidoi/articles/meter/elegy.pdf https://web.archive.org/web/20260822120947/https://lachi-lochu.conlang.org/aoidoi/articles/meter/WritingIambics.pdf https://web.archive.org/web/20260822121554/https://lachi-lochu.conlang.org/aoidoi/articles/GrkIambicComp-23-Apr-06.pdf https://web.archive.org/web/20260822121644/https://lachi-lochu.conlang.org/aoidoi/articles/writingsapphics.pdf -->
 - 💲[A Guide to Latin Meter and Verse Composition](https://anthempress.com/books/a-guide-to-latin-meter-and-verse-composition-pb)
+- Inter Versiculos – [First Steps](https://web.archive.org/web/20250327174931/https://inter-versiculos.classics.lsa.umich.edu/first-steps/) and [Resources](https://web.archive.org/web/20250215132535/https://inter-versiculos.classics.lsa.umich.edu/do-it-yourself/)
+- Perhaps translate English poetry into Latin, e.g. [Tolkien's verse](https://antigonejournal.com/2023/09/tolkien-poems-latin-sanskrit/)
+- [VATES](https://vates-journal.github.io/) publishes Latin poetry
 
 <!-- omit in toc -->
 ## Latin podcasts and YouTube channels
